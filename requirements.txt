@@ -1,2 +1,7 @@
 fastapi
 python-dotenv
+pydantic
+python-multipart
+httpx   
+boto3
+pypdf

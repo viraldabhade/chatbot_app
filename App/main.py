@@ -8,7 +8,6 @@ app = FastAPI()
 def read_root():
     return {"message": "Hello, World!"}
 
-
 @app.get("/home")
 def chat():
     response = generate_reply([{"role": "user", "content": "Hello, who are you?"}])
